@@ -1,8 +1,8 @@
-# 🌐 Network Configuration 
+# Network Configuration 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 1. [Master Addressing Table](#1-master-addressing-table)
 2. [Static Server Reference](#2-static-server-reference)
 3. [Packet Tracer Test Matrix](#3-packet-tracer-test-matrix)
